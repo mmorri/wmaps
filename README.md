@@ -254,4 +254,5 @@ python cli.py api --port 8001    # run the FastAPI server
 
 ## 📄 License
 
-This project uses publicly available e-commerce sample data for educational purposes.
+Original work is covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+The e-commerce sample data is used for educational purposes and retains its own terms.

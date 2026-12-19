@@ -1,4 +1,6 @@
 [project]
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 name = "wmaps"
 version = "0.1.0"
 description = "E-Commerce Sales Rank Analysis and API"
